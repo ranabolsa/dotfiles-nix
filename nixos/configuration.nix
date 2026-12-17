@@ -67,9 +67,13 @@
   environment.systemPackages = [
     # Editores de texto
     pkgs.vim
+    pkgs.vscodium
 
     # Simuladores de terminal
     pkgs.kitty
+
+    # Exploradores de archivos
+    pkgs.yazi
 
     # No lo sé :c
     pkgs.wget
