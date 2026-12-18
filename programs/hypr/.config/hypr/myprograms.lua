@@ -3,7 +3,7 @@
 local myprograms = {}
 
 myprograms.terminal = "kitty"
-myprograms.fileManager = "dolphin"
+myprograms.fileManager = "yazi"
 myprograms.menu = "hyprlauncher"
 
 return myprograms

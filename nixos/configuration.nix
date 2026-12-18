@@ -59,11 +59,16 @@
     packages = with pkgs; [];
   };
 
+  # Aliases
+  environment.shellAliases = {
+    nconf = "sudo nano /etc/nixos/configuration.nix";
+    nrswitch = "sudo nixos-rebuild switch";
+  };
+
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
   # List packages installed in system profile.
-  # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = [
     # Editores de texto
     pkgs.vim
@@ -75,6 +80,9 @@
     # Exploradores de archivos
     pkgs.yazi
 
+    # Barra de tareas
+    pkgs.waybar
+
     # No lo sé :c
     pkgs.wget
 
@@ -82,8 +90,19 @@
     pkgs.git
     pkgs.stow
 
+    # Pa compilar
+    pkgs.gcc
+    pkgs.gnumake
+
     # Fastfetch (duh)
     pkgs.fastfetch
+  ];
+
+  # Fuentes
+  fonts.packages = [
+    pkgs.font-awesome
+    pkgs.nerd-fonts.jetbrains-mono
+    pkgs.nerd-fonts.symbols-only
   ];
 
   # Hyprland
