@@ -2,6 +2,7 @@
 
 --(requirements)
 require("monitors")
+require("autostart")
 require("myprograms")
 require("env-variables")
 require("looks")
@@ -9,24 +10,9 @@ require("input")
 require("keybindings")
 require("winworks")
 
-
 --(work in progress :v)
 
--------------------
----- AUTOSTART ----
--------------------
-
--- See https://wiki.hypr.land/configuring/core/autostart/
-
--- Autostart necessary processes (like notifications daemons, status bars, etc.)
--- Or execute your favorite apps at launch like this:
---
--- hl.on("hyprland.start", function () 
---   hl.exec_cmd(terminal)
---   hl.exec_cmd("nm-applet")
---   hl.exec_cmd("waybar & hyprpaper & firefox")
--- end)
-
+--(YA SÉ QUE ESTÁ MUY CUTRE, YA ME LO CURRARÉ)
 
 -----------------------
 ----- PERMISSIONS -----

@@ -5,29 +5,25 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
+  # Creo que esto sirve para modularizar la conf
+  imports = [
       /etc/nixos/hardware-configuration.nix
-    ];
+  ];
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 
-  networking.hostName = "chili"; # Define your hostname.
-  # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
+  # Hostname
+  networking.hostName = "chili";
 
-  # Configure network proxy if necessary
-  # networking.proxy.default = "http://user:password@proxy:port/";
-  # networking.proxy.noProxy = "127.0.0.1,localhost,internal.domain";
-
-  # Enable networking
+  # Enable networking (no sé lo que es)
   networking.networkmanager.enable = true;
 
-  # Set your time zone.
+  # Zona horaria
   time.timeZone = "Europe/Madrid";
 
-  # Select internationalisation properties.
+  # Select internationalisation properties (cosas importantes)
   i18n.defaultLocale = "es_ES.UTF-8";
 
   i18n.extraLocaleSettings = {
@@ -42,16 +38,16 @@
     LC_TIME = "es_ES.UTF-8";
   };
 
-  # Configure keymap in X11
+  # Idioma del teclado en X11
   services.xserver.xkb = {
     layout = "es";
     variant = "";
   };
 
-  # Configure console keymap
+  # Idioma del teclado de la consola
   console.keyMap = "es";
 
-  # Define a user account. Don't forget to set a password with ‘passwd’.
+  # Usuarios
   users.users."proplayer" = {
     isNormalUser = true;
     description = "David MP";
@@ -68,7 +64,7 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # List packages installed in system profile.
+  # Paquetes :D
   environment.systemPackages = [
     # Editores de texto
     pkgs.vim
@@ -83,6 +79,12 @@
     # Barra de tareas
     pkgs.waybar
 
+    # Fondo de pantalla
+    pkgs.hyprpaper
+
+    # Lanzador de aplicaciones
+    pkgs.hyprlauncher
+
     # No lo sé :c
     pkgs.wget
 
@@ -96,6 +98,9 @@
 
     # Fastfetch (duh)
     pkgs.fastfetch
+
+    # Godot(!!!)
+    pkgs.godot
   ];
 
   # Fuentes
@@ -115,6 +120,8 @@
     enable = true;
   };
 
+
+  # Aún no sé lo que hace esto de abajo (ToT)
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
   # programs.mtr.enable = true;
