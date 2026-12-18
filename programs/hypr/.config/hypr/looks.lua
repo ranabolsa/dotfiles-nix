@@ -8,7 +8,7 @@ hl.config({
         border_size = 2,
 
         col = {
-            active_border   = "rgba(eeeeeeee)",
+            active_border   = "rgba(999999ee)",
             inactive_border = "rgba(595959aa)",
         },
 
@@ -22,12 +22,11 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 10,
+        rounding       = 5,
         rounding_power = 2,
 
-        -- Change transparency of focused and unfocused windows
-        active_opacity   = 1.0,
-        inactive_opacity = 1.0,
+        active_opacity   = 0.95,
+        inactive_opacity = 0.85,
 
         shadow = {
             enabled      = true,
@@ -38,7 +37,7 @@ hl.config({
 
         blur = {
             enabled   = true,
-            size      = 3,
+            size      = 4,
             passes    = 1,
             vibrancy  = 0.1696,
         },
