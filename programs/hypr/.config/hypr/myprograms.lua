@@ -4,7 +4,7 @@ local myprograms = {}
 
 myprograms.terminal = "kitty"
 myprograms.fileManager = "yazi"
-myprograms.menu = "hyprlauncher"
+myprograms.menu = "fuzzel"
 myprograms.browser = "firefox"
 
 return myprograms

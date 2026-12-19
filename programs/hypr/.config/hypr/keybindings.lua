@@ -15,6 +15,7 @@ hl.bind("Super_L", hl.dsp.exec_cmd(myprograms.menu))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(myprograms.browser))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("poweroff"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))

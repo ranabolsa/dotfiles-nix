@@ -76,14 +76,14 @@
     # Exploradores de archivos
     pkgs.yazi
 
+    # Lanzadores de archivos
+    pkgs.fuzzel
+
     # Barra de tareas
     pkgs.waybar
 
     # Fondo de pantalla
     pkgs.hyprpaper
-
-    # Lanzador de aplicaciones
-    pkgs.hyprlauncher
 
     # No lo sé :c
     pkgs.wget
@@ -101,6 +101,9 @@
 
     # Godot(!!!)
     pkgs.godot
+
+    # Digital
+    pkgs.digital
   ];
 
   # Fuentes
