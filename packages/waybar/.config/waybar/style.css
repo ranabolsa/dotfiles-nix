@@ -9,7 +9,7 @@
 window#waybar {
   background-color: rgba(29, 32, 33, 0.5);
   color: #eeeeee;
-  border-bottom: 2px solid rgba(153, 153, 153, 0.7);
+  border-bottom: 2px solid rgba(153, 153, 153, 0.5);
 }
 
 window#waybar.hidden {
@@ -21,7 +21,7 @@ window#waybar.hidden {
 }
 
 #workspaces button {
-  padding: 2px 4px;
+  padding: 2px 8px;
   margin: 0px 0px;
   color: #eeeeee;
   background: transparent;
@@ -50,7 +50,16 @@ window#waybar.hidden {
 }
 
 #clock {
-  padding: 2px 8px;
+  padding: 2px 0px;
+  padding-right: 8px;
   margin: 0px 0px;
   font-weight: bold;
 }
+
+#pulseaudio {
+  padding: 2px 0px;
+  padding-right: 6px;
+  margin: 0px 0px;
+  font-weight: bold;
+}
+

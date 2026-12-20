@@ -85,6 +85,10 @@
     # Fondo de pantalla
     pkgs.hyprpaper
 
+    # Notificaciones
+    pkgs.dunst
+    pkgs.libnotify
+
     # No lo sé :c
     pkgs.wget
 
