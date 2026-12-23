@@ -5,7 +5,7 @@
 
   "modules-left": ["hyprland/workspaces"],
   "modules-center": ["hyprland/window"],
-  "modules-right": ["pulseaudio", "clock"],
+  "modules-right": ["clock"],
 
   "hyprland/workspaces": {
     "format": "{name}",

@@ -2,12 +2,13 @@
 # your system. Help is available in the configuration.nix(5) man page, on
 # https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
 
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   # Creo que esto sirve para modularizar la conf
   imports = [
       /etc/nixos/hardware-configuration.nix
+      /etc/nixos/gaming.nix
   ];
 
   # Use the systemd-boot EFI boot loader.
@@ -108,7 +109,22 @@
 
     # Digital
     pkgs.digital
+
+    # Discordo?
+    pkgs.discordo
+
+    # Greeter
+    pkgs.ly
   ];
+
+  # Greeter
+  services.displayManager.ly = {
+    enable = true;
+    settings = {
+      animate = true;
+      bigclock = true;
+    };
+  };
 
   # Fuentes
   fonts.packages = [
@@ -126,7 +142,6 @@
   programs.firefox = {
     enable = true;
   };
-
 
   # Aún no sé lo que hace esto de abajo (ToT)
   # Some programs need SUID wrappers, can be configured further or are
